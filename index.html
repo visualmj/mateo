@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Invitación Baby Shower</title>
+
+    <!-- Tipografía amigable para móviles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Vincular con tus estilos -->
+    <link rel="stylesheet" href="love letter 2.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="card" aria-label="Invitación a Baby Shower">
+        <span class="badge">🍼 Baby Shower</span>
+
+        <!-- Imagen del dinosaurio en lugar del emoji -->
+        <div class="hero" aria-hidden="true">
+          <img src="nada.png" alt="Dinosaurio bebé" class="dino-img" />
+        </div>
+
+        <h1>¡Acompáñanos a celebrar la llegada de bebé<br /><strong>Mateo Leonardo</strong>!</h1>
+        <p class="subtitle">en honor a sus papás <strong>Jessi</strong> y <strong>Lalo</strong></p>
+
+        <section class="details" aria-label="Detalles del evento">
+          <div class="row">
+            <div class="icon">📅</div>
+            <div>
+              <strong>Fecha</strong>
+              <span>Sábado 13 de septiembre de 2025</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="icon">⏰</div>
+            <div>
+              <strong>Hora</strong>
+              <span>4:10 p.m.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="icon">📍</div>
+            <div>
+              <strong>Lugar</strong>
+              <span>"Salón KALO terraza de eventos"</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/524773831731?text=Confirmo%20mi%20asistencia%20al%20Baby%20Shower%20🦕" target="_blank" rel="noopener">
+            Confirmar por WhatsApp
+          </a>
+          <a class="btn btn-outline" 
+             href="https://www.google.com/maps/search/?api=1&query=Calle+Parral+Ote.+2503,+Mirador+de+Arbide+37426,+León+de+los+Aldama,+GTO" 
+             target="_blank" 
+             rel="noopener">
+             Ver ubicación en Google Maps
+          </a>
+        </div>
+
+        <!-- Contenedor para confeti -->
+        <div id="dino-confetti"></div>
+
+        <footer>Si no puedes asistir, háznoslo saber. ¡Te esperamos!</footer>
+      </article>
+    </main>
+
+    <!-- Sonido rugido -->
+    <audio id="dinoRoar" src="T rex roar.mp3" preload="auto"></audio>
+
+    <!-- Script principal -->
+    <script src="love letter 2.js"></script>
+  </body>
+</html>
